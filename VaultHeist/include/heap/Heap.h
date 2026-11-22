@@ -39,6 +39,7 @@ public:
     int getOperationCount() const;
     int getElement(int index) const;
     int max(int a, int b) const;
+    int getDepth() const;
 
     // Setters
     void insert(int value);

@@ -345,7 +345,6 @@ void Renderer::updateStar(Renderer* curr, int act, int ns)
 					c--;
 					if (item == to_string(curr->levelID))
 					{
-						cout << "Good\n";
 						change = true;
 					}
 				}

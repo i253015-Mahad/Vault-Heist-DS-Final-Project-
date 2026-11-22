@@ -199,6 +199,14 @@ int MaxHeap::max(int a, int b) const
 	return (heap[a] >= heap[b]) ? a : b;
 }
 
+int MaxHeap::getDepth() const
+{
+	int d = 1;
+	while (pow(2, d) - 1 < Size)
+		d++;
+	return d;
+}
+
 // Setters
 
 void MaxHeap::insert(int value)
